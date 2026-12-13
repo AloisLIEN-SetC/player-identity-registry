@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="572" viewBox="0 0 1200 572" role="img" aria-labelledby="t d"><title id="t">Player Identity Registry</title>
+<desc id="d">Local VM replay. Alice registers Aurora_7, Bob cannot claim it, Alice renames to Nova_7, and Aurora_7 stays retired.</desc><rect x="0" y="0" width="1200" height="572" rx="26" fill="#0c1426"/>
+<text x="48" y="58" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="33" font-weight="700">Player Identity Registry</text><text x="863" y="54" fill="#90a6c8" font-family="monospace" font-size="17" font-weight="700">GNO VM    /    LOCAL REPLAY</text>
+<rect x="48" y="86" width="1104" height="1" rx="0" fill="#32425d"/><rect x="70" y="152" width="2" height="270" rx="0" fill="#334968"/>
+<g><circle cx="71" cy="152" r="22" fill="#192942"/>
+<text x="65" y="159" fill="#bad0ec" font-family="Arial, sans-serif" font-size="19" font-weight="700">1</text><text x="116" y="149" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">Claim a name</text>
+<text x="116" y="179" fill="#a9bdda" font-family="Arial, sans-serif" font-size="19" font-weight="400">Alice registers Aurora_7.</text></g>
+<g><circle cx="71" cy="243" r="22" fill="#192942"/>
+<text x="65" y="250" fill="#bad0ec" font-family="Arial, sans-serif" font-size="19" font-weight="700">2</text><text x="116" y="240" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">Block a collision</text>
+<text x="116" y="270" fill="#a9bdda" font-family="Arial, sans-serif" font-size="19" font-weight="400">Bob requests AURORA_7.</text></g>
+<g><circle cx="71" cy="334" r="22" fill="#192942"/>
+<text x="65" y="341" fill="#bad0ec" font-family="Arial, sans-serif" font-size="19" font-weight="700">3</text><text x="116" y="331" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">Rename once</text>
+<text x="116" y="361" fill="#a9bdda" font-family="Arial, sans-serif" font-size="19" font-weight="400">Alice switches to Nova_7.</text></g>
+<g><circle cx="71" cy="425" r="22" fill="#192942"/>
+<text x="65" y="432" fill="#bad0ec" font-family="Arial, sans-serif" font-size="19" font-weight="700">4</text><text x="116" y="422" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">Retire the old name</text>
+<text x="116" y="452" fill="#a9bdda" font-family="Arial, sans-serif" font-size="19" font-weight="400">Nobody can claim Aurora_7 again.</text></g>
+<rect x="534" y="117" width="618" height="355" rx="20" fill="#182640"/><rect x="48" y="505" width="1104" height="1" rx="0" fill="#32425d"/>
+<text x="48" y="543" fill="#b3c5df" font-family="Arial, sans-serif" font-size="18" font-weight="400">Two wallet identities   /   One player name at a time</text><text x="905" y="543" fill="#a9bdda" font-family="monospace" font-size="16" font-weight="700">NO LIVE TRANSACTIONS</text>
+<g opacity="1"><animate attributeName="opacity" values="1;0;0;0;1" keyTimes="0;0.25;0.5;0.75;1" dur="24s" calcMode="discrete" repeatCount="indefinite"/>
+<circle cx="71" cy="152" r="22" fill="#55dfc2"/><text x="65" y="159" fill="#0c1426" font-family="Arial, sans-serif" font-size="19" font-weight="700">1</text>
+<text x="116" y="149" fill="#55dfc2" font-family="Arial, sans-serif" font-size="23" font-weight="700">Claim a name</text><rect x="565" y="147" width="4" height="22" rx="2" fill="#55dfc2"/>
+<text x="584" y="165" fill="#55dfc2" font-family="monospace" font-size="20" font-weight="700">Register()</text><text x="1065" y="164" fill="#a9bdda" font-family="monospace" font-size="16" font-weight="700">01/04</text>
+<text x="565" y="211" fill="#a9bdda" font-family="Arial, sans-serif" font-size="20" font-weight="400">First claim</text><text x="561" y="274" fill="#ffffff" font-family="monospace" font-size="55" font-weight="700">Aurora_7</text>
+<rect x="565" y="301" width="554" height="1" rx="0" fill="#3b4e6d"/><text x="565" y="341" fill="#96add0" font-family="Arial, sans-serif" font-size="15" font-weight="700">OWNER</text>
+<text x="735" y="341" fill="#96add0" font-family="Arial, sans-serif" font-size="15" font-weight="700">REVISION</text><text x="892" y="341" fill="#96add0" font-family="Arial, sans-serif" font-size="15" font-weight="700">STATE</text>
+<text x="565" y="375" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">Alice</text><text x="735" y="375" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">1</text>
+<text x="892" y="375" fill="#55dfc2" font-family="Arial, sans-serif" font-size="21" font-weight="700">ACTIVE</text><text x="565" y="435" fill="#d7e5fe" font-family="Arial, sans-serif" font-size="20" font-weight="400">No payment attached</text>
+</g><g opacity="0">
+<animate attributeName="opacity" values="0;1;0;0;0" keyTimes="0;0.25;0.5;0.75;1" dur="24s" calcMode="discrete" repeatCount="indefinite"/><circle cx="71" cy="243" r="22" fill="#ffbc75"/>
+<text x="65" y="250" fill="#0c1426" font-family="Arial, sans-serif" font-size="19" font-weight="700">2</text><text x="116" y="240" fill="#ffbc75" font-family="Arial, sans-serif" font-size="23" font-weight="700">Block a collision</text>
+<rect x="565" y="147" width="4" height="22" rx="2" fill="#ffbc75"/><text x="584" y="165" fill="#ffbc75" font-family="monospace" font-size="20" font-weight="700">Owner()</text>
+<text x="1065" y="164" fill="#a9bdda" font-family="monospace" font-size="16" font-weight="700">02/04</text><text x="565" y="211" fill="#a9bdda" font-family="Arial, sans-serif" font-size="20" font-weight="400">Same spelling, different case</text>
+<text x="561" y="274" fill="#ffffff" font-family="monospace" font-size="55" font-weight="700">Aurora_7</text><rect x="565" y="301" width="554" height="1" rx="0" fill="#3b4e6d"/>
+<text x="565" y="341" fill="#96add0" font-family="Arial, sans-serif" font-size="15" font-weight="700">OWNER</text><text x="735" y="341" fill="#96add0" font-family="Arial, sans-serif" font-size="15" font-weight="700">REVISION</text>
+<text x="892" y="341" fill="#96add0" font-family="Arial, sans-serif" font-size="15" font-weight="700">STATE</text><text x="565" y="375" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">Alice</text>
+<text x="735" y="375" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">1</text><text x="892" y="375" fill="#ffbc75" font-family="Arial, sans-serif" font-size="21" font-weight="700">CLAIM REJECTED</text>
+<text x="565" y="435" fill="#d7e5fe" font-family="Arial, sans-serif" font-size="20" font-weight="400">The original owner keeps the name.</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.25;0.5;0.75;1" dur="24s" calcMode="discrete" repeatCount="indefinite"/>
+<circle cx="71" cy="334" r="22" fill="#a99dff"/><text x="65" y="341" fill="#0c1426" font-family="Arial, sans-serif" font-size="19" font-weight="700">3</text>
+<text x="116" y="331" fill="#a99dff" font-family="Arial, sans-serif" font-size="23" font-weight="700">Rename once</text><rect x="565" y="147" width="4" height="22" rx="2" fill="#a99dff"/>
+<text x="584" y="165" fill="#a99dff" font-family="monospace" font-size="20" font-weight="700">Rename()</text><text x="1065" y="164" fill="#a9bdda" font-family="monospace" font-size="16" font-weight="700">03/04</text>
+<text x="565" y="211" fill="#a9bdda" font-family="Arial, sans-serif" font-size="20" font-weight="400">Revision checked</text><text x="561" y="274" fill="#ffffff" font-family="monospace" font-size="55" font-weight="700">Nova_7</text>
+<rect x="565" y="301" width="554" height="1" rx="0" fill="#3b4e6d"/><text x="565" y="341" fill="#96add0" font-family="Arial, sans-serif" font-size="15" font-weight="700">OWNER</text>
+<text x="735" y="341" fill="#96add0" font-family="Arial, sans-serif" font-size="15" font-weight="700">REVISION</text><text x="892" y="341" fill="#96add0" font-family="Arial, sans-serif" font-size="15" font-weight="700">STATE</text>
+<text x="565" y="375" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">Alice</text><text x="735" y="375" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">2</text>
+<text x="892" y="375" fill="#a99dff" font-family="Arial, sans-serif" font-size="21" font-weight="700">RENAMED</text><text x="565" y="435" fill="#d7e5fe" font-family="Arial, sans-serif" font-size="20" font-weight="400">100 GNOT in the test VM</text>
+</g><g opacity="0">
+<animate attributeName="opacity" values="0;0;0;1;0" keyTimes="0;0.25;0.5;0.75;1" dur="24s" calcMode="discrete" repeatCount="indefinite"/><circle cx="71" cy="425" r="22" fill="#55dfc2"/>
+<text x="65" y="432" fill="#0c1426" font-family="Arial, sans-serif" font-size="19" font-weight="700">4</text><text x="116" y="422" fill="#55dfc2" font-family="Arial, sans-serif" font-size="23" font-weight="700">Retire the old name</text>
+<rect x="565" y="147" width="4" height="22" rx="2" fill="#55dfc2"/><text x="584" y="165" fill="#55dfc2" font-family="monospace" font-size="20" font-weight="700">Available()</text>
+<text x="1065" y="164" fill="#a9bdda" font-family="monospace" font-size="16" font-weight="700">04/04</text><text x="565" y="211" fill="#a9bdda" font-family="Arial, sans-serif" font-size="20" font-weight="400">Old name lookup</text>
+<text x="561" y="274" fill="#ffffff" font-family="monospace" font-size="55" font-weight="700">Aurora_7</text><rect x="565" y="301" width="554" height="1" rx="0" fill="#3b4e6d"/>
+<text x="565" y="341" fill="#96add0" font-family="Arial, sans-serif" font-size="15" font-weight="700">OWNER</text><text x="735" y="341" fill="#96add0" font-family="Arial, sans-serif" font-size="15" font-weight="700">REVISION</text>
+<text x="892" y="341" fill="#96add0" font-family="Arial, sans-serif" font-size="15" font-weight="700">STATE</text><text x="565" y="375" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">None</text>
+<text x="735" y="375" fill="#eaf2ff" font-family="Arial, sans-serif" font-size="23" font-weight="700">—</text><text x="892" y="375" fill="#55dfc2" font-family="Arial, sans-serif" font-size="21" font-weight="700">RETIRED</text>
+<text x="565" y="435" fill="#d7e5fe" font-family="Arial, sans-serif" font-size="20" font-weight="400">Available returns false. Alice owns Nova_7.</text></g>
+</svg>
