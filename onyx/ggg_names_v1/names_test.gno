@@ -43,3 +43,23 @@ func TestNormalizedSameNameDoesNotTransfer(cur realm,t *testing.T){
  before:=banker.NewReadonlyBanker().GetCoin(beneficiary,"ugnot");rejects(t,func(){Rename(cross(cur),"Original",1,"oRIGINAL")})
  if banker.NewReadonlyBanker().GetCoin(beneficiary,"ugnot")!=before||profiles[alice].revision!=1||profiles[alice].name!="Original"{t.Fatal("same name incurred transfer or mutation")}
 }
+
+func TestOldScoreAfterRename(cur realm, t *testing.T) {
+ reset()
+ testing.SetRealm(testing.NewUserRealm(alice))
+ Register(cross(cur), "Aurora_7")
+ coins := chain.NewCoins(chain.Coin{Denom:"ugnot", Amount:renamePrice})
+ testing.SetOriginSend(coins)
+ testing.IssueCoins(chain.PackageAddress("gno.land/r/g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4/ggg_names_v1"), coins)
+ Rename(cross(cur), "Aurora_7", 1, "Nova_7")
+ history := History(string(alice))
+ // Current spelling with an obsolete revision must still fail.
+ before := banker.NewReadonlyBanker().GetCoin(beneficiary, "ugnot")
+ testing.SetOriginSend(coins)
+ rejects(t, func(){ Rename(cross(cur), "Nova_7", 1, "OtherName") })
+ if banker.NewReadonlyBanker().GetCoin(beneficiary, "ugnot") != before || !Available("OtherName") { t.Fatal("stale edit") }
+ testing.SetRealm(testing.NewUserRealm(bob))
+ testing.SetOriginSend(chain.Coins{})
+ rejects(t, func(){ Register(cross(cur), "AURORA_7") })
+ if Available("aURORA_7") || Owner("Aurora_7") != "" || Owner("NOVA_7") != string(alice) || profiles[alice].revision != 2 || History(string(alice)) != history { t.Fatal("old score lost its identity") }
+}
