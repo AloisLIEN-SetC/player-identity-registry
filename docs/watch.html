@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Player Identity Registry · Watch the replay</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#191835;color:#faf9ff;font:17px/1.5 system-ui,sans-serif}
+header,main{width:min(1180px,93%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 0}
+a{color:#daff87;font-weight:bold;text-underline-offset:4px}video{display:block;width:100%;max-height:76vh;border-radius:12px;background:#100f23}
+p{color:#dedbf9}details{margin:1em 0 3em}summary{cursor:pointer}h1{font-size:clamp(20px,3vw,30px);letter-spacing:-.04em;margin:0}
+</style>
+<header><h1>Player Identity Registry</h1><a href="./">Try the interactive replay</a><a href="https://gno.land/">Built on Gno.land ↗</a></header>
+<main><video controls playsinline preload="metadata" poster="media/cover.jpg" aria-label="How a score stays with the same player after a rename">
+<source src="media/replay.mp4" type="video/mp4">
+<track kind="captions" src="media/replay.en.vtt" srclang="en" label="English" default></video>
+<p>52 seconds · Silent with English captions · 14 December 2026 · <a href="media/replay.mp4">MP4</a> · <a href="media/replay.en.vtt">WebVTT</a> · <a href="https://github.com/AloisLIEN-SetC/player-identity-registry">Source</a></p>
+<details><summary>Read the story and evidence</summary>
+<p>00:00 · Simulation. Alice scored 980 points as Aurora_7. Bob cannot take that name by changing its case. When she becomes Nova_7, Aurora_7 stays retired. A stale edit fails. Her game links the score to her verified address and keeps the original name and revision.</p>
+<p>00:34 · Recorded local Gno VM results. Twelve checks passed for each source snapshot with test balances.</p>
+<p>00:40 · Public RPC reads at recording time. Onyx returned the expected version. Mainnet activation was pending. Use Network in the interactive demo to check again.</p>
+<p>00:47 · Integration. Verify address control separately and scope each record to its chain and realm. Scores stay with the game.</p></details></main></html>

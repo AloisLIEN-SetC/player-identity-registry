@@ -1,5 +1,20 @@
 # Player Identity Registry
 
+**A player can change names without giving away yesterday’s win.** Games can keep the verified wallet with each score and still show the original name. Try to take Alice’s retired name as Bob.
+
+[Interactive replay](https://aloislien-setc.github.io/player-identity-registry/) · [Watch 52 seconds](https://aloislien-setc.github.io/player-identity-registry/watch.html) · [Onyx realm](https://onyx.testnets.gno.land/r/g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4/ggg_names_v1) · [Mainnet awaiting activation on 14 Dec 2026](https://gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) · [Built on Gno.land](https://gno.land/)
+
+No wallet, account or installation needed. Try your own spelling at step three. Recheck the public nodes in **Network**. For offline replay, download [index.html](docs/index.html).
+
+| What you see | Where it runs | What it proves |
+|---|---|---|
+| Replay | Scripted illustration in your browser | How the policy works for Alice and Bob |
+| Network | Live read-only requests to the selected public node | Reported chain, package status and, when live, version |
+| `bash review.sh` | Actual Gno VM, local test balances | Ownership, retirement, stale updates and payment invariants on both source snapshots |
+| Deployment receipts below | Historical chain records | Package submission only |
+
+[Integrate a scoreboard](INTEGRATION.md). None of these steps sends a transaction. The original game uses PostgreSQL for player names today.
+
 [![Registry verification](https://github.com/AloisLIEN-SetC/player-identity-registry/actions/workflows/verify.yml/badge.svg)](https://github.com/AloisLIEN-SetC/player-identity-registry/actions/workflows/verify.yml)
 
 **Who owns a player name after a rename?** A Gno realm binds one public pseudonym to a wallet address. When a player changes their name, the previous spelling and all its case variants stay unavailable. A second wallet cannot claim the old identity.
@@ -21,7 +36,7 @@ bash review.sh --checksums
 bash review.sh
 ```
 
-The checksum-only command checks four file hashes and compares both implementations. The full script runs ten regression tests and the player journey on each snapshot. The [workflow](.github/workflows/verify.yml) pins the Gno toolchain. The runner adapts the mock bank address to each module in a temporary directory, leaving all published files unchanged.
+The checksum-only command checks four file hashes and compares both implementations. The full script runs eleven regression tests and the player journey on each snapshot. The [workflow](.github/workflows/verify.yml) pins the Gno toolchain. The runner adapts the mock bank address to each module in a temporary directory, leaving all published files unchanged.
 
 | Step | Player action | What you can verify |
 | --- | --- | --- |
@@ -32,7 +47,7 @@ The checksum-only command checks four file hashes and compares both implementati
 
 ## What's on the network?
 
-**Status on 13 December 2026.** Onyx is the testnet deployment. Its public gateway can be intermittent. Mainnet accepted the package transaction and is still awaiting activation. A successful package submission does not prove that the realm is callable. The local walkthrough is independent of both networks.
+**Status on 14 December 2026.** Onyx returned the expected RegistryVersion. Its public gateway can be intermittent. Mainnet accepted the package transaction and is still awaiting activation. A successful package submission does not prove that the realm is callable. The local walkthrough is independent of both networks.
 
 | Network | Package and deployment record | Source |
 | --- | --- | --- |
@@ -52,4 +67,4 @@ The two deployments use different publisher addresses. Each folder preserves its
 
 This repository contains the complete standalone registry. GnoGno Go! is the game that motivated it. The game client, server, progression and commercial purchases are separate. The game keeps its own PostgreSQL identity records while mainnet activation is pending. The realm awards no lives, scores or speed upgrades.
 
-Built on [Gno.land](https://gno.land/). See the [network terms](https://github.com/gnolang/gno/blob/master/TERMS.md) and [network license](https://gno.land/license) for code published on-chain. No affiliation with or endorsement by Gno.land is implied.
+Personal project independent of Graiphic. No official affiliation with Gno.land. [Built on Gno.land](https://gno.land/) · [Attribution, network license and scope](ATTRIBUTION.md).
