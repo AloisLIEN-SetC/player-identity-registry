@@ -25,7 +25,8 @@ A stale revision cannot overwrite the latest name.
 Local Gno VM results for both snapshots. Test balances only.
 
 00:00:40.000 --> 00:00:47.000
-14 Dec 2026 · Onyx responded. Mainnet activation was pending.
+14 Dec · Onyx live. Mainnet was pending.
+15 Dec update · Mainnet is now live.
 
 00:00:47.000 --> 00:00:52.000
 Keep the verified address, network, revision and original name.

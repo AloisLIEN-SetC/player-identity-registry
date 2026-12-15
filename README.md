@@ -2,7 +2,7 @@
 
 **A player can change names without giving away yesterday’s win.** Games can keep the verified wallet with each score and still show the original name. Try to take Alice’s retired name as Bob.
 
-[Interactive replay](https://aloislien-setc.github.io/player-identity-registry/) · [Watch 52 seconds](https://aloislien-setc.github.io/player-identity-registry/watch.html) · [Onyx realm](https://onyx.testnets.gno.land/r/g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4/ggg_names_v1) · [Mainnet awaiting activation on 14 Dec 2026](https://gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) · [Built on Gno.land](https://gno.land/)
+[Interactive replay](https://aloislien-setc.github.io/player-identity-registry/) · [Watch 52 seconds](https://aloislien-setc.github.io/player-identity-registry/watch.html) · [Onyx realm](https://onyx.testnets.gno.land/r/g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4/ggg_names_v1) · [Mainnet · live](https://gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) · [Built on Gno.land](https://gno.land/)
 
 No wallet, account or installation needed. Try your own spelling at step three. Recheck the public nodes in **Network**. For offline replay, download [index.html](docs/index.html).
 
@@ -47,12 +47,14 @@ The checksum-only command checks four file hashes and compares both implementati
 
 ## What's on the network?
 
-**Status on 14 December 2026.** Onyx returned the expected RegistryVersion. Its public gateway can be intermittent. Mainnet accepted the package transaction and is still awaiting activation. A successful package submission does not prove that the realm is callable. The local walkthrough is independent of both networks.
+**Mainnet is live.** [GPAS passed](https://gpas.gno.land/?path=gno.land%2Fr%2Fg1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t%2Fggg_names_v1) and [activation succeeded at block 2,292,422](https://rpc.gno.land/tx?hash=0xD670B9D55895C67740CC4B87FF2DA066941C818C806C212F4F4EA56BCFD9B4C6) on 15 December 2026. RegistryVersion and the rendered page responded on gnoland-1. Verify both networks with the **Network** tab. The video predates activation.
+
+Mainnet realm · `gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1`
 
 | Network | Package and deployment record | Source |
 | --- | --- | --- |
 | Onyx · `onyx-1` | [GnoWeb](https://onyx.testnets.gno.land/r/g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4/ggg_names_v1) · [block 735122](https://rpc.onyx.testnets.gno.land/tx?hash=0x23B0CD3120F8BEFD37F18406930D12DBCF17862B835137429A9C42BD5221667E) | [Onyx package](onyx/ggg_names_v1) |
-| Mainnet · `gnoland-1` | [GnoWeb status](https://gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) · [block 1425955](https://rpc.gno.land/tx?hash=0x857F971737169751CB7088F1B52F482902DAEA864B56542866CDAF72F776E95B) | [Mainnet package](mainnet/ggg_names_v1) |
+| Mainnet · `gnoland-1` | [GnoWeb](https://gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) · [block 1425955](https://rpc.gno.land/tx?hash=0x857F971737169751CB7088F1B52F482902DAEA864B56542866CDAF72F776E95B) | [Mainnet package](mainnet/ggg_names_v1) |
 
 The two deployments use different publisher addresses. Each folder preserves its own `gnomod.toml` and `names.gno` with LF line endings. The source differences are the header, version marker and GnoWeb description. The registry logic is identical. Hashes in [review.sh](review.sh) check local files against recorded digests. They do not query or attest to current chain state.
 
@@ -65,6 +67,6 @@ The two deployments use different publisher addresses. Each folder preserves its
 
 ## Scope and attribution
 
-This repository contains the complete standalone registry. GnoGno Go! is the game that motivated it. The game client, server, progression and commercial purchases are separate. The game keeps its own PostgreSQL identity records while mainnet activation is pending. The realm awards no lives, scores or speed upgrades.
+This repository contains the complete standalone registry. GnoGno Go! is the game that motivated it. The game client, server, progression and commercial purchases are separate. The game keeps its own PostgreSQL identity records independently of the standalone registry. The realm awards no lives, scores or speed upgrades.
 
 Personal project independent of Graiphic. No official affiliation with Gno.land. [Built on Gno.land](https://gno.land/) · [Attribution, network license and scope](ATTRIBUTION.md).

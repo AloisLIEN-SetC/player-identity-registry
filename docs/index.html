@@ -67,7 +67,7 @@ em{color:#5737ce;font-style:normal}
 <footer>The game stores scores separately. This simulation assumes verified addresses. No signing or transactions. In the Gno realm, a rename costs 100 GNOT plus network costs. First registration has no application fee.</footer>
 </section>
 <section hidden>
-<span class="tag">02 / Live RPC · Read only</span><h1>Check the two deployments</h1>
+<span class="tag">02 / Live RPC · Read only</span><h1>Check the two deployments</h1><p><strong>15 Dec 2026 · <a href="https://gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1">Mainnet live</a></strong> · <a href="https://gpas.gno.land/?path=gno.land%2Fr%2Fg1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t%2Fggg_names_v1">GPAS passed</a> · <a href="https://rpc.gno.land/tx?hash=0xD670B9D55895C67740CC4B87FF2DA066941C818C806C212F4F4EA56BCFD9B4C6">Block 2,292,422</a></p><p style="overflow-wrap:anywhere">Mainnet · gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1</p>
 <p>Each check contacts the public node directly. A package can exist before anyone can call it.</p>
 <div class="grid" id="nodes"></div>
 <footer>These reads cost no GNOT. An unavailable gateway tells us nothing about the package state. A successful read does not execute a transaction.</footer></section>
@@ -139,11 +139,12 @@ $('desired').oninput=()=>{$('hint').textContent=initialHint;$('desired').removeA
 $('desired').onkeydown=e=>{if(e.key==='Enter'){$('next').focus();$('next').click()}}
 $('reset').onclick=()=>{step=0;$('desired').value='Nova_7';draw()}
 draw()
+const renameBeneficiary='g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t'
 const networks=[
- ['Onyx','onyx-1','rpc.onyx.testnets.gno.land','g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4'],
- ['Mainnet','gnoland-1','rpc.gno.land','g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t']
+ {name:'Onyx',chain:'onyx-1',host:'rpc.onyx.testnets.gno.land',publisher:'g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4'},
+ {name:'Mainnet',chain:'gnoland-1',host:'rpc.gno.land',publisher:'g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t'}
 ]
-for(const [name,chain,host,publisher] of networks){
+for(const {name,chain,host,publisher} of networks){
  const card=document.createElement('article')
  const path='gno.land/r/'+publisher+'/ggg_names_v1'
  const base='https://'+host
@@ -168,7 +169,7 @@ for(const [name,chain,host,publisher] of networks){
   }
   try{
    const status=await get('/status')
-   if(status.node_info.network!==chain||status.sync_info.catching_up)throw Error('Check node')
+   if(status.node_info.network!==chain||status.sync_info.catching_up!==false)throw Error('Check node')
    out.textContent=chain+' · Block '+status.sync_info.latest_block_height+'\n'
    const m=JSON.parse(await read(meta))
    if(m.creator!==publisher||m.path!==path)throw Error('Check package')
@@ -177,7 +178,7 @@ for(const [name,chain,host,publisher] of networks){
    if(m.status!=='live'||m.pending)throw Error('Indeterminate')
    const version=await read(query('qeval',path+'.RegistryVersion()'))
    const prefix='GGG_NAMES_'+name.toUpperCase()+'_V1'
-   if(version!=='("'+prefix+':100000000ugnot:'+networks[1][3]+'" string)')throw Error('Unexpected version')
+   if(version!=='("'+prefix+':100000000ugnot:'+renameBeneficiary+'" string)')throw Error('Unexpected version')
    out.textContent+='Callable · '+prefix+'\nRename · 100 GNOT + network costs'
    }catch(e){
    const offline=e instanceof TypeError && /fetch/i.test(e.message) || e.name==='TimeoutError' || /^HTTP /.test(e.message)
