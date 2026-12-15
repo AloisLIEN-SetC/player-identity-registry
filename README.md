@@ -2,7 +2,7 @@
 
 **A player can change names without giving away yesterday’s win.** Games can keep the verified wallet with each score and still show the original name. Try to take Alice’s retired name as Bob.
 
-[Interactive replay](https://aloislien-setc.github.io/player-identity-registry/) · [Watch 52 seconds](https://aloislien-setc.github.io/player-identity-registry/watch.html) · [Onyx realm](https://onyx.testnets.gno.land/r/g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4/ggg_names_v1) · [Mainnet · live](https://gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) · [Built on Gno.land](https://gno.land/)
+[Interactive replay](https://aloislien-setc.github.io/player-identity-registry/) · [Watch 52 seconds](https://aloislien-setc.github.io/player-identity-registry/watch.html) · [Onyx realm](https://onyx.testnets.gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) · [Mainnet · live](https://gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) · [Built on Gno.land](https://gno.land/)
 
 No wallet, account or installation needed. Try your own spelling at step three. Recheck the public nodes in **Network**. For offline replay, download [index.html](docs/index.html).
 
@@ -36,7 +36,7 @@ bash review.sh --checksums
 bash review.sh
 ```
 
-The checksum-only command checks four file hashes and compares both implementations. The full script runs eleven regression tests and the player journey on each snapshot. The [workflow](.github/workflows/verify.yml) pins the Gno toolchain. The runner adapts the mock bank address to each module in a temporary directory, leaving all published files unchanged.
+The checksum-only command checks six file hashes and compares both implementations. The full script runs eleven regression tests and the player journey on each snapshot. The [workflow](.github/workflows/verify.yml) pins the Gno toolchain. The runner adapts the mock bank address to each module in a temporary directory, leaving all published files unchanged.
 
 | Step | Player action | What you can verify |
 | --- | --- | --- |
@@ -47,16 +47,17 @@ The checksum-only command checks four file hashes and compares both implementati
 
 ## What's on the network?
 
-**Mainnet is live.** [GPAS passed](https://gpas.gno.land/?path=gno.land%2Fr%2Fg1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t%2Fggg_names_v1) and [activation succeeded at block 2,292,422](https://rpc.gno.land/tx?hash=0xD670B9D55895C67740CC4B87FF2DA066941C818C806C212F4F4EA56BCFD9B4C6) on 15 December 2026. RegistryVersion and the rendered page responded on gnoland-1. Verify both networks with the **Network** tab. The video predates activation.
+**Both networks are live.** Onyx passed GPAS and activated at block 1,873,181 on 15 December 2026. On mainnet, [GPAS passed](https://gpas.gno.land/?path=gno.land%2Fr%2Fg1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t%2Fggg_names_v1) and [activation succeeded at block 2,292,422](https://rpc.gno.land/tx?hash=0xD670B9D55895C67740CC4B87FF2DA066941C818C806C212F4F4EA56BCFD9B4C6) on 15 December 2026. RegistryVersion and the rendered page responded on gnoland-1. Verify both networks with the **Network** tab. The video predates activation.
 
 Mainnet realm · `gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1`
 
 | Network | Package and deployment record | Source |
 | --- | --- | --- |
-| Onyx · `onyx-1` | [GnoWeb](https://onyx.testnets.gno.land/r/g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4/ggg_names_v1) · [block 735122](https://rpc.onyx.testnets.gno.land/tx?hash=0x23B0CD3120F8BEFD37F18406930D12DBCF17862B835137429A9C42BD5221667E) | [Onyx package](onyx/ggg_names_v1) |
+| Onyx · `onyx-1` | [GnoWeb](https://onyx.testnets.gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) · [GPAS](https://gpas.onyx.testnets.gno.land/?path=gno.land%2Fr%2Fg1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t%2Fggg_names_v1) · [submission 1,873,170](https://rpc.onyx.testnets.gno.land/tx?hash=0x33F6AD8A1710AC161D419036D9CB34553B759A0256EF9DD54ACA595702E34571) · [activation 1,873,181](https://rpc.onyx.testnets.gno.land/tx?hash=0xB2DDAA8F20984E704B55B4B1E46F36D85591A6CFE6A9F2A26B02021D3A6E76BD) | [Onyx package](onyx/ggg_names_v1) |
+| Historical Onyx · `onyx-1` | [GnoWeb](https://onyx.testnets.gno.land/r/g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4/ggg_names_v1) · [block 735122](https://rpc.onyx.testnets.gno.land/tx?hash=0x23B0CD3120F8BEFD37F18406930D12DBCF17862B835137429A9C42BD5221667E) | [Onyx package](history/onyx/ggg_names_v1) |
 | Mainnet · `gnoland-1` | [GnoWeb](https://gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) · [block 1425955](https://rpc.gno.land/tx?hash=0x857F971737169751CB7088F1B52F482902DAEA864B56542866CDAF72F776E95B) | [Mainnet package](mainnet/ggg_names_v1) |
 
-The two deployments use different publisher addresses. Each folder preserves its own `gnomod.toml` and `names.gno` with LF line endings. The source differences are the header, version marker and GnoWeb description. The registry logic is identical. Hashes in [review.sh](review.sh) check local files against recorded digests. They do not query or attest to current chain state.
+Both current deployments share the same package path and publisher. Each chain keeps its own records. The original Onyx deployment used a different publisher. Its sources are archived unchanged from [commit ff0c27c](https://github.com/AloisLIEN-SetC/player-identity-registry/tree/ff0c27c5694588218b8ce47bee9a25e8cba7396d/onyx/ggg_names_v1). No existing records or balances migrate. The film shows the original deployment. Each folder preserves its own `gnomod.toml` and `names.gno` with LF line endings. The source differences are the header, version marker and GnoWeb description. The registry logic is identical. Hashes in [review.sh](review.sh) check local files against recorded digests. They do not query or attest to current chain state.
 
 ## Contract guide
 

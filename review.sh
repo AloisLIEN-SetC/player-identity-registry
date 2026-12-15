@@ -13,16 +13,21 @@ else
 fi
 
 "${sum[@]}" -c - <<'HASHES'
-ef7e263fec0ef3898cac633b5567ef884647fe8ff02ac729484639d727f678e1  onyx/ggg_names_v1/gnomod.toml
-c1c2db9c3a45e1f0bba7cfbb145b5d8c9b99500ff80ebf2a8da9deee74baa9b6  onyx/ggg_names_v1/names.gno
+e19abbb60e44df20e8b1807e0cd3ed495d66cc9b0df53d8bce3154cea6889213  onyx/ggg_names_v1/gnomod.toml
+dd15b29cb8690cf288d96f6ca6b50e13f5e6d42d19c39bfd06472e105d2f5f60  onyx/ggg_names_v1/names.gno
 e19abbb60e44df20e8b1807e0cd3ed495d66cc9b0df53d8bce3154cea6889213  mainnet/ggg_names_v1/gnomod.toml
 dccd0cea8d6ccd842cf29808a018b35e2a596befad630a748eea66be7a853340  mainnet/ggg_names_v1/names.gno
+ef7e263fec0ef3898cac633b5567ef884647fe8ff02ac729484639d727f678e1  history/onyx/ggg_names_v1/gnomod.toml
+c1c2db9c3a45e1f0bba7cfbb145b5d8c9b99500ff80ebf2a8da9deee74baa9b6  history/onyx/ggg_names_v1/names.gno
 HASHES
 
 # Compare the entire shared implementation between the header and version label.
 logic() { sed '1d; /^func RegistryVersion()/,$d' "$1"; }
 cmp <(logic onyx/ggg_names_v1/names.gno) <(logic mainnet/ggg_names_v1/names.gno)
-echo "Both snapshots contain the same registry logic."
+cmp onyx/ggg_names_v1/gnomod.toml mainnet/ggg_names_v1/gnomod.toml
+cmp <(logic onyx/ggg_names_v1/names.gno) <(logic history/onyx/ggg_names_v1/names.gno)
+grep -Fq 'GGG_NAMES_ONYX_V1:100000000ugnot:' onyx/ggg_names_v1/names.gno
+echo "Canonical paths and registry logic checked."
 if [[ ${1:-} == --checksums ]]; then exit 0; fi
 
 command -v gno >/dev/null || { echo "Install the gno CLI to run the VM tests." >&2; exit 1; }

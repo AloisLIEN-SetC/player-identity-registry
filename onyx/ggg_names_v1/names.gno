@@ -1,4 +1,4 @@
-// Onyx v1.5.1-rc.1. No administrator, withdrawal, upgrade or arbitrary callback.
+// Onyx edition of the GGG mainnet registry. No administrator, withdrawal, upgrade or arbitrary callback.
 package ggg_names_v1
 
 import (
@@ -76,4 +76,4 @@ func History(addr string) string {
  return out+"]"
 }
 func RegistryVersion() string {return "GGG_NAMES_ONYX_V1:100000000ugnot:"+string(beneficiary)}
-func Render(_ string) string {return "# GnoGno Go! · Onyx names\nPublic pseudonyms. First registration: network costs only. Rename: 100 GNOT plus network costs. Former names are retired. No gameplay, lives or Fast rights are granted here."}
+func Render(_ string) string {return "# GnoGno Go!\n\nA luminous PC puzzle adventure: 200 levels across 20 worlds.\n\nThis onyx-1 testnet realm stores public pseudonyms and atomic renames. The game, saves, lives, Fast and verified leaderboard run on the GGG server with PostgreSQL, not in this realm.\n\nFirst registration: no GGG charge, network and storage costs separate. Rename: 100 GNOT plus network and storage costs. Former names remain retired. No administrator, upgrade or withdrawal power.\n"}

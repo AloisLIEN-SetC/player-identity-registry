@@ -1,6 +1,6 @@
 # Add a scoreboard without trusting a display name
 
-Mainnet · [gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1](https://gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) is live on gnoland-1. Pin the chain ID and path together. Verify the publisher from package metadata and the rename beneficiary from RegistryVersion separately. GnoGno Go! still uses PostgreSQL for player names. The example below illustrates how another game could integrate this realm.
+Mainnet · [gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1](https://gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) is live on gnoland-1. The [canonical Onyx deployment](https://onyx.testnets.gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1) uses the same path on onyx-1. Read each chain independently. Pin the chain ID and path together. Verify the publisher from package metadata and the rename beneficiary from RegistryVersion separately. GnoGno Go! still uses PostgreSQL for player names. The example below illustrates how another game could integrate this realm.
 
 1. Pin a chain and package path from the README. Check the node chain ID, metadata and RegistryVersion. Never substitute another chain. For consistent reads, use a single verified height where available. A public node can fail or provide stale data.
 2. Authenticate the player separately. Store each score with the network, realm, verified address, display name, revision and block height. Never grant access based on a display name.

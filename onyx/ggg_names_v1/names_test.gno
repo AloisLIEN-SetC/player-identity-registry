@@ -22,7 +22,7 @@ func TestRenameTransferAndHistory(cur realm,t *testing.T){
  reset();testing.SetRealm(testing.NewUserRealm(alice));Register(cross(cur),"Original")
  // testing context credits envelope separately; issue to THIS realm only.
  coins:=chain.NewCoins(chain.Coin{Denom:"ugnot",Amount:renamePrice});testing.SetOriginSend(coins)
- testing.IssueCoins(chain.PackageAddress("gno.land/r/g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4/ggg_names_v1"),coins)
+ testing.IssueCoins(chain.PackageAddress("gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1"),coins)
  before:=banker.NewReadonlyBanker().GetCoin(beneficiary,"ugnot")
  Rename(cross(cur),"Original",1,"NewName")
  if banker.NewReadonlyBanker().GetCoin(beneficiary,"ugnot")-before!=renamePrice{t.Fatal("beneficiary not paid")}
@@ -33,13 +33,13 @@ func TestRenameTransferAndHistory(cur realm,t *testing.T){
 func TestConsumedEnvelope(cur realm,t *testing.T){reset();testing.SetRealm(testing.NewUserRealm(alice));Register(cross(cur),"Original");coins:=chain.NewCoins(chain.Coin{Denom:"ugnot",Amount:renamePrice});testing.SetOriginSend(coins);testing.SetOriginSpend(coins);rejects(t,func(){Rename(cross(cur),"Original",1,"NoPayment")});if Owner("Original")!=string(alice)||Owner("NoPayment")!=""{t.Fatal("consumed envelope mutated")}}
 func TestNoFreeRegistrationAfterRename(cur realm,t *testing.T){
  reset();testing.SetRealm(testing.NewUserRealm(alice));Register(cross(cur),"Original")
- coins:=chain.NewCoins(chain.Coin{Denom:"ugnot",Amount:renamePrice});testing.SetOriginSend(coins);testing.IssueCoins(chain.PackageAddress("gno.land/r/g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4/ggg_names_v1"),coins)
+ coins:=chain.NewCoins(chain.Coin{Denom:"ugnot",Amount:renamePrice});testing.SetOriginSend(coins);testing.IssueCoins(chain.PackageAddress("gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1"),coins)
  Rename(cross(cur),"Original",1,"NewName");testing.SetOriginSend(nil);rejects(t,func(){Register(cross(cur),"FreeAgain")})
  if profiles[alice].revision!=2||Owner("NewName")!=string(alice)||Owner("FreeAgain")!=""{t.Fatal("second registration changed owner record")}
 }
 func TestNormalizedSameNameDoesNotTransfer(cur realm,t *testing.T){
  reset();testing.SetRealm(testing.NewUserRealm(alice));Register(cross(cur),"Original")
- coins:=chain.NewCoins(chain.Coin{Denom:"ugnot",Amount:renamePrice});testing.SetOriginSend(coins);testing.IssueCoins(chain.PackageAddress("gno.land/r/g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4/ggg_names_v1"),coins)
+ coins:=chain.NewCoins(chain.Coin{Denom:"ugnot",Amount:renamePrice});testing.SetOriginSend(coins);testing.IssueCoins(chain.PackageAddress("gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1"),coins)
  before:=banker.NewReadonlyBanker().GetCoin(beneficiary,"ugnot");rejects(t,func(){Rename(cross(cur),"Original",1,"oRIGINAL")})
  if banker.NewReadonlyBanker().GetCoin(beneficiary,"ugnot")!=before||profiles[alice].revision!=1||profiles[alice].name!="Original"{t.Fatal("same name incurred transfer or mutation")}
 }
@@ -50,7 +50,7 @@ func TestOldScoreAfterRename(cur realm, t *testing.T) {
  Register(cross(cur), "Aurora_7")
  coins := chain.NewCoins(chain.Coin{Denom:"ugnot", Amount:renamePrice})
  testing.SetOriginSend(coins)
- testing.IssueCoins(chain.PackageAddress("gno.land/r/g1egtnurppfnh7exvzpwu3nrfyw57lmf4d375rl4/ggg_names_v1"), coins)
+ testing.IssueCoins(chain.PackageAddress("gno.land/r/g1kw3pcg8std2w989me6akdj3lkv7m8fhefldc0t/ggg_names_v1"), coins)
  Rename(cross(cur), "Aurora_7", 1, "Nova_7")
  history := History(string(alice))
  // Current spelling with an obsolete revision must still fail.
