@@ -1,5 +1,5 @@
-<!-- AL:BEGIN version="13.3" sha256="3253a1fb3f875d8a90d8400c3519b36de6cd81c13d78a3f3c9b6ddd1422f044a" -->
-# Méthode AL 13.3 · Lecture ciblée
+<!-- AL:BEGIN version="13.4" sha256="740c548e800ce85229209d9c089b769fb212e5b31e7d8496156f56de2e47d74a" -->
+# Méthode AL 13.4 · Lecture ciblée
 
 ## Critères activés par la tâche
 
@@ -89,4 +89,14 @@ Toute opération asynchrone qui actualise une interface ou un résultat métier 
 Sur données fictives, imposer l’ordre inverse, deux recalculs du même choix, une saisie pendant le calcul, une erreur tardive, l’abandon et la reconnexion. Vérifier séparément données, résultat, erreur, attente, notifications et actions, y compris dans les composants voisins. Pour les droits et changements de contexte, appliquer aussi E20.
 
 Selon le produit, utiliser clé et génération par destination, annulation de lecture ou version de données. Préserver les brouillons autorisés. Détacher l’affichage sans perdre une écriture légitime. Rapprocher les opérations à terminer, conserver chaque contribution cumulative une fois, sans rejouer une opération réelle.
+
+## E24 · FUNCTIONAL_ENVIRONMENT_PARITY
+
+Avant présentation, préciser la fonction, la promesse, les profils et les destinations de revue et de livraison. La validation d’une candidate ne vaut jamais accord sur une réduction. Par profil, confronter les conditions de compilation et d’exécution, indicateurs, droits et périmètre, données, versions, services autorisés, réseau, stockage, tâches, licences et coûts. Séparer fournisseur réel, traitement local, simulation, repli annoncé et indisponibilité.
+
+Rejouer les changements et dépendances sur configuration cible expurgée et données fictives. Vérifier affichage, route, commande, résultat, persistance, reconnexion, erreurs et refus légitimes. Adapter au produit, y compris ressources et sauvegarde du jeu, permissions et signature mobile ou réseau du contrat. Au jalon ou en cas de doute, qualifier le parcours complet. Une simulation reste prévisionnelle.
+
+Avant revue, signaler tout écart important avec source, effet utilisateur et commercial, risque, solutions, coûts et décision nécessaire. Corriger dans le mandat. Maintenir les protections. Une réduction non arbitrée bloque la qualification de ce seul parcours. Distinguer outil de démonstration et service promis.
+
+Après livraison autorisée, vérifier version et artefact servis puis l’usage effectif par profil sur la cible. Un statut HTTP, une commande visible ou une publication ne prouvent pas la capacité. Dater les preuves séparément de l’acceptation humaine. Invalider les résultats si code, configuration, habilitation ou dépendance change.
 <!-- AL:END -->

@@ -1,5 +1,5 @@
-<!-- AL:BEGIN version="13.3" sha256="9a7c731802f16b7bb352e3d211723ff19717e42bbee51e0b252de073bc829f55" -->
-## Méthode AL · 13.3 · 18 décembre 2026
+<!-- AL:BEGIN version="13.4" sha256="739f085692324d586e48477e045947886bfdf7a99770eeb615dd9f3da8cea906" -->
+## Méthode AL · 13.4 · 18 décembre 2026
 
 **01 · Mandat.** La direction fixe le résultat et les actes engageants. ChatGPT prépare, Codex réalise, vérifie, corrige et clôture. Respecter les décisions acquises, gels, exclusions, droits, budgets et protections locales plus précises. Aucun droit induit de publier, déployer, dépenser, supprimer ou traiter des données réelles. En cas de conflit, garder les protections et isoler la décision en cause. Conserver Summary, Description, Pxx et priorités sans étendre le programme.
 
@@ -13,7 +13,7 @@
 
 **Git.** Un écrivain par copie et cible. Relever branche, HEAD, index, concurrence et version servie. Comparer les correctifs des branches, worktrees, publications et revues avant consolidation. Rejouer défaut et voisins. Isoler sans écraser, imposer un stash, nettoyer, réécrire ou forcer. Suivre la politique locale, valider le diff attribué, committer en français par incrément. Vérifier avance cumulée, automatismes et coûts avant envoi autorisé groupé. Vérifier le distant, protéger le local en cas d’échec. Distinguer commit, push, CI et livraison.
 
-**03–12 · Produit et poste.** Si applicable, interface → « Parcours », contexte → E20, asynchrone → E21. Montrer tôt le parcours. Par rôle, chercher spontanément les obstacles et cas analogues. Corriger dans le mandat, examiner le rendu réel et rejouer chaque variante avant qualification visuelle. Respecter les choix validés et comparer les références. Français métier clair, libellés permanents, exemples gris lisibles, saisies conservées. Revoir guides, aides, captures et vidéos sur la cible ou justifier leur maintien. Isoler sessions, secrets et données. Fictif par défaut, mandat pour toute copie réelle même pseudonymisée. Aucun secret dans les preuves, aucun facteur personnel automatisé.
+**03–12 · Produit et poste.** Interface → « Parcours », contexte → E20, asynchrone → E21 si applicable. Revue et livraison → E24. Montrer tôt le parcours. Par rôle, anticiper obstacles et variantes. Corriger dans le mandat, examiner le rendu réel et rejouer chaque variante avant qualification visuelle. Respecter les choix validés et comparer les références. Français métier clair, libellés permanents, exemples gris lisibles, saisies conservées. Revoir guides, aides, captures et vidéos sur la cible ou justifier leur maintien. Isoler sessions, secrets et données. Fictif par défaut, mandat pour toute copie réelle même pseudonymisée. Aucun secret dans les preuves, aucun facteur personnel automatisé.
 
 **SILENCE_ABSOLU** dès le démarrage. Vérifier le confinement avant essai, sinon suspendre la lecture. Aucun son physique, changement de volume système ou du son des joueurs. Recette interactive dans le navigateur interne Codex uniquement, automatisation isolée. Aucun profil ou onglet personnel, aucune prise de focus. Réutiliser, réserver et attribuer les ressources compatibles. Préserver la revue jusqu’à retrait explicite, les données et les secours. Git seul ne sauvegarde pas tout. Fermer ses seuls temporaires et vérifier les résidus même en échec.
 
