@@ -1,5 +1,5 @@
-<!-- AL:BEGIN version="13.2" sha256="911b52bae5423af1f468f436a8f3a8e87eb7e009f95349b8fb9a633d13019fbd" -->
-# Méthode AL 13.2 · Lecture ciblée
+<!-- AL:BEGIN version="13.3" sha256="3253a1fb3f875d8a90d8400c3519b36de6cd81c13d78a3f3c9b6ddd1422f044a" -->
+# Méthode AL 13.3 · Lecture ciblée
 
 ## Critères activés par la tâche
 
@@ -81,4 +81,12 @@ Dans le suivi privé existant, rapprocher une seule fois version, tâche, risque
 2. Examiner le rendu réel de la page entière sur les formats cibles, avant et après défilement. Inspecter arrière-plans, fenêtres, notifications, champs, menus, recherche, suggestions, tableaux et accès clavier. Appliquer E17. Une capture seule ne suffit pas.
 3. Vérifier le rechargement du bon contexte et les données préchargées, historiques, pièces, aperçus, exports, mémoire, caches et stockages. Rejouer retour, actualisation, restauration, onglets isolés, requête en cours et réponse tardive. Vérifier les autres variantes selon E15.
 4. Tester séparément les habilitations côté serveur sur cas fictifs autorisés. Éprouver refus de l’ancien accès hors droits et réussite du nouvel accès autorisé. Un masque ne démontre aucun refus. Consigner séparément rendu, comportement et autorisations, avec leurs limites. Corriger dans le mandat et rejouer avant de lever un blocage.
+
+## E21 · ASYNC_RESULT_CONSISTENCY
+
+Toute opération asynchrone qui actualise une interface ou un résultat métier doit relier le résultat à la demande encore valable et au contexte courant. Même à droits constants ou au retour A → B → A, une réponse périmée ne remplace jamais la plus récente.
+
+Sur données fictives, imposer l’ordre inverse, deux recalculs du même choix, une saisie pendant le calcul, une erreur tardive, l’abandon et la reconnexion. Vérifier séparément données, résultat, erreur, attente, notifications et actions, y compris dans les composants voisins. Pour les droits et changements de contexte, appliquer aussi E20.
+
+Selon le produit, utiliser clé et génération par destination, annulation de lecture ou version de données. Préserver les brouillons autorisés. Détacher l’affichage sans perdre une écriture légitime. Rapprocher les opérations à terminer, conserver chaque contribution cumulative une fois, sans rejouer une opération réelle.
 <!-- AL:END -->
