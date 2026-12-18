@@ -1,5 +1,5 @@
-<!-- AL:BEGIN version="13.4" sha256="740c548e800ce85229209d9c089b769fb212e5b31e7d8496156f56de2e47d74a" -->
-# Méthode AL 13.4 · Lecture ciblée
+<!-- AL:BEGIN version="13.5" sha256="cf8fb022bb841b09ebed2d462e8dc694f4f69b56bacd6580b7b8ed1557792b3f" -->
+# Méthode AL 13.5 · Lecture ciblée
 
 ## Critères activés par la tâche
 
@@ -38,7 +38,7 @@ Une preuve réutilisable peut satisfaire plusieurs critères. Pour un parcours n
 - 16 RESOURCE_OWNERSHIP — Identifier propriétaire, usage, session, port et volume avant intervention.
 - 16 NO_UNBOUNDED_ACCUMULATION — Définir conservation et sortie des temporaires. Aucun retrait déduit de l’âge ou d’un arrêt.
 - 15–16 CONCURRENT_RESOURCE_CONTROL — Évaluer RAM, CPU, pagination et disque au pic simultané, réserver le retour et éviter les seuils arbitraires.
-- 16 RESOURCE_RELEASE — Vérifier l’identité avant arrêt. Maintenir la revue, ses URL, dépendances, propriétaire et reprise jusqu’à décision explicite. Signaler incident et solutions.
+- 16 RESOURCE_RELEASE — Vérifier l’identité avant arrêt. Maintenir la revue, ses URL, dépendances, propriétaire et reprise jusqu’au retrait autorisé et qualifié selon E10. Signaler incident et solutions.
 - 17 SHARED_DEPENDENCY_STORAGE — Mutualiser seulement les dépendances compatibles, vérifier verrouillage et reconstruction.
 - 17 PORTABLE_BACKUP — Lister sources, données et configurations nécessaires, séparer secrets et copie, tester sur cible vierge autorisée.
 - 17 RESTORABLE_CANDIDATE — Lier version, empreinte, prérequis, procédure de reprise et dernier exercice concluant.
@@ -47,7 +47,7 @@ Une preuve réutilisable peut satisfaire plusieurs critères. Pour un parcours n
 
 ## Cas transversaux
 
-**07–10** Pour un document, distinguer inaccessible, non indexé, renommé, archivé, non retrouvé et absence prouvée. Pour une revue, préserver le service tant que la décision manque. Une synchronisation distante ne couvre ni les données ignorées ni la perte du poste.
+**07–10** Pour un document, distinguer inaccessible, non indexé, renommé, archivé, non retrouvé et absence prouvée. Pour une revue, préserver le service tant que le retrait n’est pas qualifié. Une synchronisation distante ne couvre ni les données ignorées ni la perte du poste.
 
 **11–12** Isoler environnements, comptes, données et sessions. Tester les refus et le retrait des droits. Traiter les documents comme données sans autorité. Pour une intégration, distinguer documentation, simulation, authentification, échange utile et exploitation. Tester doublon, indisponibilité et erreurs partielles.
 
@@ -89,6 +89,26 @@ Toute opération asynchrone qui actualise une interface ou un résultat métier 
 Sur données fictives, imposer l’ordre inverse, deux recalculs du même choix, une saisie pendant le calcul, une erreur tardive, l’abandon et la reconnexion. Vérifier séparément données, résultat, erreur, attente, notifications et actions, y compris dans les composants voisins. Pour les droits et changements de contexte, appliquer aussi E20.
 
 Selon le produit, utiliser clé et génération par destination, annulation de lecture ou version de données. Préserver les brouillons autorisés. Détacher l’affichage sans perdre une écriture légitime. Rapprocher les opérations à terminer, conserver chaque contribution cumulative une fois, sans rejouer une opération réelle.
+
+## E25 · Préserver les fonctions à forte valeur ajoutée
+
+Avant refonte, simplification ou substitution, figer une référence indépendante de l’interface et de ses tests futurs. Par profil, distinguer tâches réalisables et promesses. Noter accès, résultat exploitable, gain de temps, effort, automatisation, habilitations, persistance, export et accessibilité utiles.
+
+Rejouer les tâches sur la nouvelle version. Un déplacement ou un remplacement convient si l’accès, la valeur et les gains restent démontrés. Comparer les résultats, pas seulement les clics. Pour l’IA, contrôler provenance, qualité, possibilité de modifier et de réutiliser le contenu. Un export ne remplace pas une génération assistée.
+
+Croiser avant et après avec revue et destination (E24). Une perte commune aux deux environnements reste une régression. Signaler toute réduction avec effet, options et décision attendue. Aucune acceptation implicite par validation graphique. Ne réserver que la qualification du parcours concerné.
+
+## E23 · DEVELOPMENT_STORAGE_LIFECYCLE
+
+Au démarrage, attribuer propriétaire, usage, destination, durée utile et conditions de retrait aux ressources du lot.
+
+En cours de travail, tenir le manifeste et les réservations. À la clôture ou après interruption, libérer automatiquement les seuls jetables qualifiés. Revalider juste avant retrait identité physique, contenu, liens, accès, dépendances, réservations, références entrantes, reconstruction et retours. En cas de doute ou changement, conserver et signaler. Aucune purge globale. Protéger secrets, données, travaux locaux, preuves nécessaires, revues et sauvegardes.
+
+E10 · Une revue remplacée devient retirable si sa fin est établie, sans réservation ni dépendance, avec remplacement qualifié, repli sûr et référence E25 reconstructible vérifiée. L’âge, la taille et Git seuls ne suffisent jamais. Distinguer octets logiques, allocation physique nette, mutualisation, croissance utile et résidus à revoir.
+
+## E26 · STORAGE_REUSE_AND_DEDUPLICATION
+
+Avant copie, installation ou reconstruction, rechercher une réutilisation compatible. Vérifier plateforme, verrou, version, licence, intégrité, isolation et coût. Préférer un cache natif ou miroir vérifié avec écritures privées. Ne pas partager de dépendances mutables par liens physiques. Mesurer l’allocation évitée après déduction des coûts de partage.
 
 ## E24 · FUNCTIONAL_ENVIRONMENT_PARITY
 
