@@ -1,5 +1,5 @@
-<!-- AL:BEGIN version="13.1" sha256="e95eacedf0894094d0962b73c6a25b69309f515e43809a40cbbb99fbebd3df13" -->
-# Méthode AL 13.1 · Lecture ciblée
+<!-- AL:BEGIN version="13.2" sha256="911b52bae5423af1f468f436a8f3a8e87eb7e009f95349b8fb9a633d13019fbd" -->
+# Méthode AL 13.2 · Lecture ciblée
 
 ## Critères activés par la tâche
 
@@ -66,4 +66,19 @@ Sur la branche réelle, repérer en tête et en fin les points de reprise, puis 
 ## Collecte · LESSON_CAPTURE (E19)
 
 Incident récurrent ou réussite transférable → vérifier la règle existante et rapprocher les doublons (E14). Corriger localement si le cas est isolé. Sinon consigner spontanément le mécanisme anonymisé et le test fictif dans la file privée autorisée. Sans dispositif compatible, indiquer la limite et fournir une proposition textuelle réutilisable. Aucun rapport systématique, conversation, secret, donnée métier, client ou envoi automatique. Distinguer proposition, validation explicite déjà acquise le cas échéant, diffusion et efficacité. Ne jamais élargir les droits.
+
+## Mission · lot significatif
+
+À l’ouverture ou à la reprise, comparer la version vraiment lue dans cette session au marqueur AL:BEGIN de la racine physique. Vérifier branche, répertoire de lancement, consignes parentes et imbriquées, y compris les dérogations. Si la session est ancienne, relire les changements applicables avant de poursuivre. Ne pas déduire une adoption du disque ou d’une autre copie. Après changement de branche ou de copie, recommencer. En cas de doute, version inconnue.
+
+Dans le suivi privé existant, rapprocher une seule fois version, tâche, risque, règle exercée, effet et preuve datée. Distinguer vérification technique et revue humaine. Sans dispositif compatible, garder une note locale anonyme. Aucun historique de conversation, secret, contenu client ou envoi automatique.
+
+## E20 · ROLE_TRANSITION_ISOLATION
+
+À chaque changement de rôle, profil, organisation, établissement, identité, dossier, destinataire ou mode de consultation, vérifier l’absence de résidu du contexte quitté. Adapter au produit et au risque. Toute information antérieure susceptible d’être exposée à une personne non habilitée bloque la qualification du parcours.
+
+1. Définir les droits attendus avant et après. Semer des marqueurs fictifs distincts. Exercer les deux sens, y compris consultation interne, aperçu externe, déconnexion et autre identité.
+2. Examiner le rendu réel de la page entière sur les formats cibles, avant et après défilement. Inspecter arrière-plans, fenêtres, notifications, champs, menus, recherche, suggestions, tableaux et accès clavier. Appliquer E17. Une capture seule ne suffit pas.
+3. Vérifier le rechargement du bon contexte et les données préchargées, historiques, pièces, aperçus, exports, mémoire, caches et stockages. Rejouer retour, actualisation, restauration, onglets isolés, requête en cours et réponse tardive. Vérifier les autres variantes selon E15.
+4. Tester séparément les habilitations côté serveur sur cas fictifs autorisés. Éprouver refus de l’ancien accès hors droits et réussite du nouvel accès autorisé. Un masque ne démontre aucun refus. Consigner séparément rendu, comportement et autorisations, avec leurs limites. Corriger dans le mandat et rejouer avant de lever un blocage.
 <!-- AL:END -->
